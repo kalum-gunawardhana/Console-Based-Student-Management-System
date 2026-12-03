@@ -49,7 +49,6 @@ public class StudentManagementSystem {
     }
 
     private int findStudentIndex(String targetId) {
-        // Linear search: O(n) worst-case time.
         for (int index = 0; index < studentCount; index++) {
             if (students[index].getStudentId().equalsIgnoreCase(targetId.trim())) {
                 return index;
